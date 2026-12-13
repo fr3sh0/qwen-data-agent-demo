@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.gradio/
+.agent_runs/
+ray_results/
+*.log
+*.pem
+*.zip
+*.mp4
+*.parquet
+Q1_data/
+Q1_outputs/*.jsonl
